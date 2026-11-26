@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-11-23T04:33:42.726Z",
+  "fetchedAt": "2026-11-26T05:49:24.182Z",
   "baselineAt": "2026-06-20",
   "sources": [
     "https://code.claude.com/docs/en/commands.md",
     "https://code.claude.com/docs/en/skills.md"
   ],
-  "count": 120,
+  "count": 125,
   "entries": [
     {
       "type": "command",
@@ -51,10 +51,10 @@
       "name": "/artifact-capabilities",
       "args": "",
       "hasRequiredArg": false,
-      "description": "**[Skill](https://code.claude.com/docs/en/skills.md#bundled-skills).** Load the reference for the runtime capabilities a published [artifact](https://code.claude.com/docs/en/artifacts.md) can use, such as [calling your connectors](https://code.claude.com/docs/en/artifacts.md#pull-live-data-with-mcp-connectors) or [offering a file download](https://code.claude.com/docs/en/artifacts.md#offer-a-file-download), including which ones your account has. Claude normally loads it on its own before building a page that uses one. Available where [artifacts](https://code.claude.com/docs/en/artifacts.md#availability) are",
+      "description": "**[Skill](https://code.claude.com/docs/en/skills.md#bundled-skills).** Load the reference for the runtime capabilities a published [artifact](https://code.claude.com/docs/en/artifacts.md) can use, such as [calling your connectors](https://code.claude.com/docs/en/artifacts.md#pull-live-data-with-mcp-connectors) or [offering a file download](https://code.claude.com/docs/en/artifacts.md#offer-a-file-download), including which ones your account has. Requires [artifacts](https://code.claude.com/docs/en/artifacts.md#availability)",
       "descriptionKo": "",
       "aliases": [],
-      "searchText": "Skill. Load the reference for the runtime capabilities a published artifact can use, such as calling your connectors or offering a file download, including which ones your account has. Claude normally loads it on its own before building a page that uses one. Available where artifacts are",
+      "searchText": "Skill. Load the reference for the runtime capabilities a published artifact can use, such as calling your connectors or offering a file download, including which ones your account has. Requires artifacts",
       "firstSeen": "2026-10-01",
       "minVersion": "",
       "resources": []
@@ -129,12 +129,12 @@
       "name": "/background",
       "args": "[prompt]",
       "hasRequiredArg": false,
-      "description": "Detach the current session to run as a [background agent](https://code.claude.com/docs/en/agent-view.md) and free this terminal. Pass a prompt to send one more instruction before detaching. Monitor the session with `claude agents`. To copy the conversation into a new background session while this one keeps running, use `/fork`. Alias: `/bg`",
+      "description": "Detach the current session to run as a [background agent](https://code.claude.com/docs/en/agent-view.md) and free this terminal. Pass a prompt to send one more instruction before detaching. Monitor the session with `claude agents`. To copy the conversation into a new background session while this one keeps running, use `/fork`. While a `/ship` or `/steward` watch is on, see [Messages during a watch](https://code.claude.com/docs/en/ship-command-troubleshooting.md#messages-during-a-watch). Alias: `/bg`",
       "descriptionKo": "현재 세션을 [백그라운드 에이전트](https://code.claude.com/docs/en/agent-view)로 분리하여 실행하고 이 터미널을 해제합니다. 분리하기 전에 한 번 더 명령을 입력할 수 있도록 프롬프트를 전달합니다. `claude agents`을 통해 세션을 모니터링합니다. 별칭: `/bg`",
       "aliases": [
         "/bg"
       ],
-      "searchText": "Detach the current session to run as a background agent and free this terminal. Pass a prompt to send one more instruction before detaching. Monitor the session with claude agents. To copy the conversation into a new background session while this one keeps running, use /fork. Alias: /bg 현재 세션을 백그라운드 에이전트로 분리하여 실행하고 이 터미널을 해제합니다. 분리하기 전에 한 번 더 명령을 입력할 수 있도록 프롬프트를 전달합니다. claude agents을 통해 세션을 모니터링합니다. 별칭: /bg",
+      "searchText": "Detach the current session to run as a background agent and free this terminal. Pass a prompt to send one more instruction before detaching. Monitor the session with claude agents. To copy the conversation into a new background session while this one keeps running, use /fork. While a /ship or /steward watch is on, see Messages during a watch. Alias: /bg 현재 세션을 백그라운드 에이전트로 분리하여 실행하고 이 터미널을 해제합니다. 분리하기 전에 한 번 더 명령을 입력할 수 있도록 프롬프트를 전달합니다. claude agents을 통해 세션을 모니터링합니다. 별칭: /bg",
       "firstSeen": "2026-06-20",
       "minVersion": "",
       "resources": []
@@ -230,6 +230,19 @@
       "aliases": [],
       "searchText": "Skill. Load Claude API and Managed Agents reference material for your project's language. Also activates automatically when your code imports anthropic or @anthropic-ai/sdk. For what each subcommand does and the version it requires, see Work on Claude API projects Skill. 프로젝트에서 사용하는 언어(Python, TypeScript, Java, Go, Ruby, C, PHP 또는 cURL)에 맞는 Claude API 참조 자료와 관리형 에이전트(Managed Agents) 참조 자료를 불러옵니다. 도구 사용법, 스트리밍, 일괄 처리, 구조화된 출력 및 흔한 실수 등을 다룹니다. 또한 코드에서 anthropic 또는 @anthropic-ai/sdk를 임포트하면 자동으로 활성화됩니다. /claude-api migrate를 실행하여 기존 Claude API 코드를 최신 모델로 업그레이드하세요. Claude가 스캔할 파일과 적용할 모델을 묻고, 버전 간에 변경된 모델 ID, 사고 구성 및 기타 매개변수를 업데이트합니다. /claude-api managed-agents-onboard를 실행하면 처음부터 새로운 관리형 에이전트를 생성하는 대화형 안내를 확인할 수 있습니다.",
       "firstSeen": "2026-06-20",
+      "minVersion": "",
+      "resources": []
+    },
+    {
+      "type": "command",
+      "name": "/claude-approvals",
+      "args": "[what to change or explain]",
+      "hasRequiredArg": false,
+      "description": "**[Skill](https://code.claude.com/docs/en/skills.md#bundled-skills).** Edit, explain, or tune a [Claude Approvals](https://code.claude.com/docs/en/approvals.md) policy file or classifier. Requires Claude Code v2.1.331 or later and [feature-flag fetching](https://code.claude.com/docs/en/env-vars.md#features-that-need-feature-flag-fetching)",
+      "descriptionKo": "",
+      "aliases": [],
+      "searchText": "Skill. Edit, explain, or tune a Claude Approvals policy file or classifier. Requires Claude Code v2.1.331 or later and feature-flag fetching",
+      "firstSeen": "2026-11-26",
       "minVersion": "",
       "resources": []
     },
@@ -850,6 +863,19 @@
     },
     {
       "type": "command",
+      "name": "/motion",
+      "args": "[brief]",
+      "hasRequiredArg": false,
+      "description": "**[Skill](https://code.claude.com/docs/en/skills.md#bundled-skills).** Make a new animation from your brief as a [Claude Motion](https://support.claude.com/en/articles/17454997-get-started-with-claude-motion) artifact, for example `/motion an explainer of how our deploy pipeline works`. Available in local sessions in the [Desktop app](https://code.claude.com/docs/en/desktop.md) and in Anthropic-hosted [cloud sessions](https://code.claude.com/docs/en/claude-code-on-the-web.md), not in the terminal or IDE extensions. Requires Claude Code v2.1.323 or later and a Team or Enterprise account where the [Motion template is available](https://code.claude.com/docs/en/artifacts.md#start-from-a-slides-design-or-docs-template)",
+      "descriptionKo": "",
+      "aliases": [],
+      "searchText": "Skill. Make a new animation from your brief as a Claude Motion artifact, for example /motion an explainer of how our deploy pipeline works. Available in local sessions in the Desktop app and in Anthropic-hosted cloud sessions, not in the terminal or IDE extensions. Requires Claude Code v2.1.323 or later and a Team or Enterprise account where the Motion template is available",
+      "firstSeen": "2026-11-26",
+      "minVersion": "",
+      "resources": []
+    },
+    {
+      "type": "command",
       "name": "/output-style",
       "args": "[style]",
       "hasRequiredArg": false,
@@ -965,10 +991,10 @@
       "name": "/privacy-settings",
       "args": "",
       "hasRequiredArg": false,
-      "description": "View and update your privacy settings. Only available for Pro, Max, and Ultra plan subscribers",
+      "description": "View and update your privacy settings or get a link to them on claude.ai. Only available for Pro, Max, and Ultra plan subscribers",
       "descriptionKo": "개인정보 설정을 확인하고 수정하세요. Pro 및 Max 요금제 가입자만 이용 가능합니다.",
       "aliases": [],
-      "searchText": "View and update your privacy settings. Only available for Pro, Max, and Ultra plan subscribers 개인정보 설정을 확인하고 수정하세요. Pro 및 Max 요금제 가입자만 이용 가능합니다.",
+      "searchText": "View and update your privacy settings or get a link to them on claude.ai. Only available for Pro, Max, and Ultra plan subscribers 개인정보 설정을 확인하고 수정하세요. Pro 및 Max 요금제 가입자만 이용 가능합니다.",
       "firstSeen": "2026-06-20",
       "minVersion": "",
       "resources": []
@@ -1258,6 +1284,19 @@
       "resources": []
     },
     {
+      "type": "command",
+      "name": "/ship",
+      "args": ":review",
+      "hasRequiredArg": false,
+      "description": "Alias for [`/code-review`](https://code.claude.com/docs/en/code-review-local)",
+      "descriptionKo": "",
+      "aliases": [],
+      "searchText": "Alias for /code-review",
+      "firstSeen": "2026-11-26",
+      "minVersion": "",
+      "resources": []
+    },
+    {
       "type": "skill",
       "name": "/simplify",
       "args": "[target]",
@@ -1345,6 +1384,21 @@
       "aliases": [],
       "searchText": "Configure Claude Code's status line. Describe what you want, or run without arguments to auto-configure from your shell prompt Claude Code의 상태 줄을 구성하세요. 원하는 내용을 입력하거나, 인수를 지정하지 않고 실행하면 셸 프롬프트에서 자동으로 구성됩니다.",
       "firstSeen": "2026-06-20",
+      "minVersion": "",
+      "resources": []
+    },
+    {
+      "type": "command",
+      "name": "/steward",
+      "args": "[pr] [+bot]",
+      "hasRequiredArg": false,
+      "description": "**[Skill](https://code.claude.com/docs/en/skills.md#bundled-skills).** Watch your open GitHub pull request in this session and push fixes for review feedback and failing checks, without the review that [`/ship`](https://code.claude.com/docs/en/ship-command) runs first. `/steward stop` ends the watch. See [Watch without a review using `/steward`](https://code.claude.com/docs/en/ship-command#start-a-watch-with-%2Fsteward). If the command is missing, see [Troubleshooting](https://code.claude.com/docs/en/ship-command-troubleshooting.md). Alias: `/ship:steward`",
+      "descriptionKo": "",
+      "aliases": [
+        "/ship"
+      ],
+      "searchText": "Skill. Watch your open GitHub pull request in this session and push fixes for review feedback and failing checks, without the review that /ship runs first. /steward stop ends the watch. See Watch without a review using /steward. If the command is missing, see Troubleshooting. Alias: /ship:steward",
+      "firstSeen": "2026-11-26",
       "minVersion": "",
       "resources": []
     },
@@ -1596,6 +1650,19 @@
       "resources": []
     },
     {
+      "type": "command",
+      "name": "/whiteboard",
+      "args": "[brief]",
+      "hasRequiredArg": false,
+      "description": "**[Skill](https://code.claude.com/docs/en/skills.md#bundled-skills).** Make a new whiteboard from your brief as a [Claude Whiteboards](https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards) artifact, for example `/whiteboard a service map of the checkout flow`. Requires Claude Code v2.1.323 or later, a session where [artifacts are available](https://code.claude.com/docs/en/artifacts.md#availability), and an account where the [Whiteboards template is available](https://code.claude.com/docs/en/artifacts.md#start-from-a-slides-design-or-docs-template). When your organization has that template off, the command doesn't appear, so ask an Owner to [turn it on](https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans#h_6e06d8f1a8)",
+      "descriptionKo": "",
+      "aliases": [],
+      "searchText": "Skill. Make a new whiteboard from your brief as a Claude Whiteboards artifact, for example /whiteboard a service map of the checkout flow. Requires Claude Code v2.1.323 or later, a session where artifacts are available, and an account where the Whiteboards template is available. When your organization has that template off, the command doesn't appear, so ask an Owner to turn it on",
+      "firstSeen": "2026-11-26",
+      "minVersion": "",
+      "resources": []
+    },
+    {
       "type": "skill",
       "name": "/workflow-authoring",
       "args": "",
@@ -1623,6 +1690,36 @@
     }
   ],
   "officialVideos": [
+    {
+      "videoId": "8Aoq6mJeAXI",
+      "title": "Lessons from building agents on the Claude Platform",
+      "url": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
+      "published": "2026-11-24T17:01:50+00:00"
+    },
+    {
+      "videoId": "Fp1P03610wM",
+      "title": "Dance as Waves with Claude",
+      "url": "https://www.youtube.com/watch?v=Fp1P03610wM",
+      "published": "2026-11-24T16:55:57+00:00"
+    },
+    {
+      "videoId": "ANcPabMDH14",
+      "title": "Explaining Claude’s CRISPR-like discovery",
+      "url": "https://www.youtube.com/watch?v=ANcPabMDH14",
+      "published": "2026-11-23T20:35:03+00:00"
+    },
+    {
+      "videoId": "EuOg5f_Egns",
+      "title": "Everything new in Claude this month",
+      "url": "https://www.youtube.com/watch?v=EuOg5f_Egns",
+      "published": "2026-11-23T16:56:38+00:00"
+    },
+    {
+      "videoId": "qQ6M5neU2ew",
+      "title": "Everything new in Claude this month",
+      "url": "https://www.youtube.com/watch?v=qQ6M5neU2ew",
+      "published": "2026-11-23T16:45:58+00:00"
+    },
     {
       "videoId": "t2Zo3YAJdj4",
       "title": "Five brand new ways to use Claude at work",
@@ -1682,36 +1779,6 @@
       "title": "Your apps have moved into Claude",
       "url": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
       "published": "2026-11-10T17:26:06+00:00"
-    },
-    {
-      "videoId": "4sV2Wzo1V1s",
-      "title": "Meet Claude Fable 5.2",
-      "url": "https://www.youtube.com/watch?v=4sV2Wzo1V1s",
-      "published": "2026-11-09T19:04:05+00:00"
-    },
-    {
-      "videoId": "vdYynH177h0",
-      "title": "Claude Fable 5.2 designs a working voice-assistant hub",
-      "url": "https://www.youtube.com/watch?v=vdYynH177h0",
-      "published": "2026-11-09T18:57:00+00:00"
-    },
-    {
-      "videoId": "FMbXUxn_nBw",
-      "title": "Claude Mythos 5.2 predicts the structure of a therapy capsid",
-      "url": "https://www.youtube.com/watch?v=FMbXUxn_nBw",
-      "published": "2026-11-09T18:56:56+00:00"
-    },
-    {
-      "videoId": "6a1QSJlsYpU",
-      "title": "Introducing Claude Fable 5.2",
-      "url": "https://www.youtube.com/watch?v=6a1QSJlsYpU",
-      "published": "2026-11-09T18:56:50+00:00"
-    },
-    {
-      "videoId": "4ZsVR-6YOzs",
-      "title": "How Salesforce uses Claude Code",
-      "url": "https://www.youtube.com/watch?v=4ZsVR-6YOzs",
-      "published": "2026-11-06T17:03:04+00:00"
     }
   ]
 }

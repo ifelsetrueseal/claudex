@@ -1,12 +1,25 @@
 {
-  "fetchedAt": "2026-11-30T04:56:06.215Z",
+  "fetchedAt": "2026-12-03T22:41:03.581Z",
   "baselineAt": "2026-06-20",
   "sources": [
     "https://code.claude.com/docs/en/commands.md",
     "https://code.claude.com/docs/en/skills.md"
   ],
-  "count": 125,
+  "count": 126,
   "entries": [
+    {
+      "type": "command",
+      "name": "/access",
+      "args": "",
+      "hasRequiredArg": false,
+      "description": "Open a read-only list of the verification programs your account is in, such as the [Cyber Verification Program](https://support.claude.com/en/articles/14604842-cyber-verification-program). Requires a Claude subscription and Claude Code v2.1.334 or later",
+      "descriptionKo": "",
+      "aliases": [],
+      "searchText": "Open a read-only list of the verification programs your account is in, such as the Cyber Verification Program. Requires a Claude subscription and Claude Code v2.1.334 or later",
+      "firstSeen": "2026-12-03",
+      "minVersion": "",
+      "resources": []
+    },
     {
       "type": "command",
       "name": "/add-dir",
@@ -51,10 +64,10 @@
       "name": "/artifact-capabilities",
       "args": "",
       "hasRequiredArg": false,
-      "description": "**[Skill](https://code.claude.com/docs/en/skills.md#bundled-skills).** Load the reference for the runtime capabilities a published [artifact](https://code.claude.com/docs/en/artifacts.md) can use, such as [calling your connectors](https://code.claude.com/docs/en/artifacts.md#pull-live-data-with-mcp-connectors) or [offering a file download](https://code.claude.com/docs/en/artifacts.md#offer-a-file-download), including which ones your account has. Requires [artifacts](https://code.claude.com/docs/en/artifacts.md#availability)",
+      "description": "**[Skill](https://code.claude.com/docs/en/skills.md#bundled-skills).** Load the reference for the runtime capabilities a published [artifact](https://code.claude.com/docs/en/artifacts.md) can use, such as [calling your connectors](https://code.claude.com/docs/en/artifacts.md#pull-live-data-with-mcp-connectors) or [offering a file download](https://code.claude.com/docs/en/artifacts.md#offer-a-file-download), including which ones your account has. Offered in some sessions that have [artifacts](https://code.claude.com/docs/en/artifacts.md#availability)",
       "descriptionKo": "",
       "aliases": [],
-      "searchText": "Skill. Load the reference for the runtime capabilities a published artifact can use, such as calling your connectors or offering a file download, including which ones your account has. Requires artifacts",
+      "searchText": "Skill. Load the reference for the runtime capabilities a published artifact can use, such as calling your connectors or offering a file download, including which ones your account has. Offered in some sessions that have artifacts",
       "firstSeen": "2026-10-01",
       "minVersion": "",
       "resources": []
@@ -64,10 +77,10 @@
       "name": "/artifact-diagramming",
       "args": "",
       "hasRequiredArg": false,
-      "description": "**[Skill](https://code.claude.com/docs/en/skills.md#bundled-skills).** Load diagramming guidance for Claude to follow in [artifacts](https://code.claude.com/docs/en/artifacts.md): when a diagram helps, what to draw, and how to write inline SVG that stays legible in light and dark themes. Requires Claude Code v2.1.221 or later",
+      "description": "**[Skill](https://code.claude.com/docs/en/skills.md#bundled-skills).** Load diagramming guidance for Claude to follow in [artifacts](https://code.claude.com/docs/en/artifacts.md): when a diagram helps, what to draw, and how to write inline SVG that stays legible in light and dark themes. Offered in some sessions that have [artifacts](https://code.claude.com/docs/en/artifacts.md#availability). Requires Claude Code v2.1.221 or later",
       "descriptionKo": "",
       "aliases": [],
-      "searchText": "Skill. Load diagramming guidance for Claude to follow in artifacts: when a diagram helps, what to draw, and how to write inline SVG that stays legible in light and dark themes. Requires Claude Code v2.1.221 or later",
+      "searchText": "Skill. Load diagramming guidance for Claude to follow in artifacts: when a diagram helps, what to draw, and how to write inline SVG that stays legible in light and dark themes. Offered in some sessions that have artifacts. Requires Claude Code v2.1.221 or later",
       "firstSeen": "2026-10-01",
       "minVersion": "",
       "resources": []
@@ -223,12 +236,12 @@
     {
       "type": "skill",
       "name": "/claude-api",
-      "args": "[migrate|upgrade|api-version|managed-agents-onboard|managed-agents-secure|prompt-audit|cost-optimize|latency-optimize|build-eval|hillclimb|preserved-thinking-migration]",
+      "args": "[migrate|upgrade|api-version|managed-agents-onboard|managed-agents-secure|prompt-audit|harness-audit|cost-optimize|latency-optimize|build-eval|hillclimb|preserved-thinking-migration]",
       "hasRequiredArg": false,
-      "description": "**[Skill](https://code.claude.com/docs/en/skills.md#bundled-skills).** Load [Claude API](https://platform.claude.com/docs/en/api/overview) and [Managed Agents](https://platform.claude.com/docs/en/managed-agents/overview) reference material for your project's language. Also activates automatically when your code imports `anthropic` or `@anthropic-ai/sdk`. For what each subcommand does and the version it requires, see [Work on Claude API projects](https://code.claude.com/docs/en/skills.md#work-on-claude-api-projects)",
+      "description": "**[Skill](https://code.claude.com/docs/en/skills.md#bundled-skills).** Load [Claude API](https://platform.claude.com/docs/en/api/overview) and [Managed Agents](https://platform.claude.com/docs/en/managed-agents/overview) reference material for your project's language. For what each subcommand does and the version it requires, see [Work on Claude API projects](https://code.claude.com/docs/en/skills.md#work-on-claude-api-projects)",
       "descriptionKo": "**[Skill](https://code.claude.com/docs/en/skills#bundled-skills).** 프로젝트에서 사용하는 언어(Python, TypeScript, Java, Go, Ruby, C#, PHP 또는 cURL)에 맞는 Claude API 참조 자료와 관리형 에이전트(Managed Agents) 참조 자료를 불러옵니다. 도구 사용법, 스트리밍, 일괄 처리, 구조화된 출력 및 흔한 실수 등을 다룹니다. 또한 코드에서 `anthropic` 또는 `@anthropic-ai/sdk`를 임포트하면 자동으로 활성화됩니다. `/claude-api migrate`를 실행하여 기존 Claude API 코드를 최신 모델로 업그레이드하세요. Claude가 스캔할 파일과 적용할 모델을 묻고, 버전 간에 변경된 모델 ID, 사고 구성 및 기타 매개변수를 업데이트합니다. `/claude-api managed-agents-onboard`를 실행하면 처음부터 새로운 관리형 에이전트를 생성하는 대화형 안내를 확인할 수 있습니다.",
       "aliases": [],
-      "searchText": "Skill. Load Claude API and Managed Agents reference material for your project's language. Also activates automatically when your code imports anthropic or @anthropic-ai/sdk. For what each subcommand does and the version it requires, see Work on Claude API projects Skill. 프로젝트에서 사용하는 언어(Python, TypeScript, Java, Go, Ruby, C, PHP 또는 cURL)에 맞는 Claude API 참조 자료와 관리형 에이전트(Managed Agents) 참조 자료를 불러옵니다. 도구 사용법, 스트리밍, 일괄 처리, 구조화된 출력 및 흔한 실수 등을 다룹니다. 또한 코드에서 anthropic 또는 @anthropic-ai/sdk를 임포트하면 자동으로 활성화됩니다. /claude-api migrate를 실행하여 기존 Claude API 코드를 최신 모델로 업그레이드하세요. Claude가 스캔할 파일과 적용할 모델을 묻고, 버전 간에 변경된 모델 ID, 사고 구성 및 기타 매개변수를 업데이트합니다. /claude-api managed-agents-onboard를 실행하면 처음부터 새로운 관리형 에이전트를 생성하는 대화형 안내를 확인할 수 있습니다.",
+      "searchText": "Skill. Load Claude API and Managed Agents reference material for your project's language. For what each subcommand does and the version it requires, see Work on Claude API projects Skill. 프로젝트에서 사용하는 언어(Python, TypeScript, Java, Go, Ruby, C, PHP 또는 cURL)에 맞는 Claude API 참조 자료와 관리형 에이전트(Managed Agents) 참조 자료를 불러옵니다. 도구 사용법, 스트리밍, 일괄 처리, 구조화된 출력 및 흔한 실수 등을 다룹니다. 또한 코드에서 anthropic 또는 @anthropic-ai/sdk를 임포트하면 자동으로 활성화됩니다. /claude-api migrate를 실행하여 기존 Claude API 코드를 최신 모델로 업그레이드하세요. Claude가 스캔할 파일과 적용할 모델을 묻고, 버전 간에 변경된 모델 ID, 사고 구성 및 기타 매개변수를 업데이트합니다. /claude-api managed-agents-onboard를 실행하면 처음부터 새로운 관리형 에이전트를 생성하는 대화형 안내를 확인할 수 있습니다.",
       "firstSeen": "2026-06-20",
       "minVersion": "",
       "resources": []
@@ -465,12 +478,12 @@
       "name": "/desktop",
       "args": "",
       "hasRequiredArg": false,
-      "description": "Continue the current session in the Claude Code Desktop app. Requires macOS or x64 Windows and a Claude subscription. Alias: `/app`",
+      "description": "Continue the current session in the Claude Code Desktop app. Requires a Claude subscription. See the [`/desktop` requirements](https://code.claude.com/docs/en/desktop#coming-from-the-cli) for supported platforms and their minimum versions. Alias: `/app`",
       "descriptionKo": "Claude Code Desktop 앱에서 현재 세션을 계속합니다. macOS 또는 Windows 환경과 Claude 구독이 필요합니다. 별칭: `/app`",
       "aliases": [
         "/app"
       ],
-      "searchText": "Continue the current session in the Claude Code Desktop app. Requires macOS or x64 Windows and a Claude subscription. Alias: /app Claude Code Desktop 앱에서 현재 세션을 계속합니다. macOS 또는 Windows 환경과 Claude 구독이 필요합니다. 별칭: /app",
+      "searchText": "Continue the current session in the Claude Code Desktop app. Requires a Claude subscription. See the /desktop requirements for supported platforms and their minimum versions. Alias: /app Claude Code Desktop 앱에서 현재 세션을 계속합니다. macOS 또는 Windows 환경과 Claude 구독이 필요합니다. 별칭: /app",
       "firstSeen": "2026-06-20",
       "minVersion": "",
       "resources": []
@@ -588,10 +601,10 @@
       "name": "/focus",
       "args": "",
       "hasRequiredArg": false,
-      "description": "Toggle the focus view, which shows only your last prompt, a one-line tool-call summary with edit diffstats, and the final response. The tool-call summary also counts the subagents launched in the turn and collapses completed background-task notifications into a single count. The selection persists across sessions; set [`viewMode`](https://code.claude.com/docs/en/settings-reference#viewmode) in settings to override it. Only available in [fullscreen rendering](https://code.claude.com/docs/en/fullscreen.md). From a [Remote Control](https://code.claude.com/docs/en/remote-control.md) client, run `/focus [on|off]` to turn the focus view on or off for the current session only, without changing your saved selection; this requires Claude Code v2.1.281 or later. The [VS Code extension](https://code.claude.com/docs/en/vs-code.md#use-the-prompt-box) offers its own Focus view as a command-menu toggle, stored as an extension setting, independent of `viewMode`",
+      "description": "Toggle the focus view, which shows only your last prompt, a one-line tool-call summary with edit diffstats, and the final response. In the terminal, `/focus` requires [fullscreen rendering](https://code.claude.com/docs/en/fullscreen.md) and stays in effect across sessions; set [`viewMode`](https://code.claude.com/docs/en/settings-reference#viewmode) in settings to override it. From a Remote Control client, `/focus` [lasts for the current session only](https://code.claude.com/docs/en/remote-control.md#limitations) and requires Claude Code v2.1.281 or later",
       "descriptionKo": "포커스 보기를 켜거나 끄면, 가장 최근의 프롬프트, 편집 차이 정보를 포함한 한 줄짜리 도구 호출 요약, 그리고 최종 응답만 표시됩니다. 이 설정은 세션 간에 유지되며, 설정에서 [`viewMode`](https://code.claude.com/docs/en/settings#available-settings)를 설정하여 이를 재정의할 수 있습니다. [전체 화면 렌더링](https://code.claude.com/docs/en/fullscreen) 모드에서만 사용할 수 있습니다.",
       "aliases": [],
-      "searchText": "Toggle the focus view, which shows only your last prompt, a one-line tool-call summary with edit diffstats, and the final response. The tool-call summary also counts the subagents launched in the turn and collapses completed background-task notifications into a single count. The selection persists across sessions; set viewMode in settings to override it. Only available in fullscreen rendering. From a Remote Control client, run /focus [on|off] to turn the focus view on or off for the current session only, without changing your saved selection; this requires Claude Code v2.1.281 or later. The VS Code extension offers its own Focus view as a command-menu toggle, stored as an extension setting, independent of viewMode 포커스 보기를 켜거나 끄면, 가장 최근의 프롬프트, 편집 차이 정보를 포함한 한 줄짜리 도구 호출 요약, 그리고 최종 응답만 표시됩니다. 이 설정은 세션 간에 유지되며, 설정에서 viewMode를 설정하여 이를 재정의할 수 있습니다. 전체 화면 렌더링 모드에서만 사용할 수 있습니다.",
+      "searchText": "Toggle the focus view, which shows only your last prompt, a one-line tool-call summary with edit diffstats, and the final response. In the terminal, /focus requires fullscreen rendering and stays in effect across sessions; set viewMode in settings to override it. From a Remote Control client, /focus lasts for the current session only and requires Claude Code v2.1.281 or later 포커스 보기를 켜거나 끄면, 가장 최근의 프롬프트, 편집 차이 정보를 포함한 한 줄짜리 도구 호출 요약, 그리고 최종 응답만 표시됩니다. 이 설정은 세션 간에 유지되며, 설정에서 viewMode를 설정하여 이를 재정의할 수 있습니다. 전체 화면 렌더링 모드에서만 사용할 수 있습니다.",
       "firstSeen": "2026-06-20",
       "minVersion": "",
       "resources": []
@@ -809,12 +822,12 @@
     {
       "type": "command",
       "name": "/mcp",
-      "args": "[reconnect (<server>|all)|enable|disable [<server>|all]]",
+      "args": "[(reconnect|enable|disable) (<server>|all)]",
       "hasRequiredArg": true,
-      "description": "Manage MCP server connections and OAuth authentication. Run with no argument to open the interactive list, or pass `reconnect`, `enable`, or `disable` with a server name or `all` to change connection state without opening it. `reconnect all` [retries every server that failed or needs authentication](https://code.claude.com/docs/en/mcp.md#retry-failed-servers-yourself). In non-interactive mode (`-p`), running it with no argument prints a text summary of server status instead of opening the list",
+      "description": "Manage MCP server connections and OAuth authentication. Run with no argument to open the interactive list, or pass `reconnect`, `enable`, or `disable` with a server name or `all` to change connection state without opening it. `reconnect all` [retries every server that failed or needs authentication](https://code.claude.com/docs/en/mcp.md#retry-failed-servers-yourself). In non-interactive mode (`-p`), `/mcp` with no argument prints a text summary of server status",
       "descriptionKo": "MCP 서버 연결 및 OAuth 인증을 관리합니다. 인수를 지정하지 않고 실행하면 대화형 목록이 열리고, `reconnect <server>`을 전달하면 연결이 끊긴 서버 하나를 다시 연결할 수 있으며, `enable` / `disable`에 서버 이름을 지정하거나 `all`을 전달하면 대화 상자를 열지 않고도 연결 상태를 변경할 수 있습니다.",
       "aliases": [],
-      "searchText": "Manage MCP server connections and OAuth authentication. Run with no argument to open the interactive list, or pass reconnect, enable, or disable with a server name or all to change connection state without opening it. reconnect all retries every server that failed or needs authentication. In non-interactive mode (-p), running it with no argument prints a text summary of server status instead of opening the list MCP 서버 연결 및 OAuth 인증을 관리합니다. 인수를 지정하지 않고 실행하면 대화형 목록이 열리고, reconnect <server을 전달하면 연결이 끊긴 서버 하나를 다시 연결할 수 있으며, enable / disable에 서버 이름을 지정하거나 all을 전달하면 대화 상자를 열지 않고도 연결 상태를 변경할 수 있습니다.",
+      "searchText": "Manage MCP server connections and OAuth authentication. Run with no argument to open the interactive list, or pass reconnect, enable, or disable with a server name or all to change connection state without opening it. reconnect all retries every server that failed or needs authentication. In non-interactive mode (-p), /mcp with no argument prints a text summary of server status MCP 서버 연결 및 OAuth 인증을 관리합니다. 인수를 지정하지 않고 실행하면 대화형 목록이 열리고, reconnect <server을 전달하면 연결이 끊긴 서버 하나를 다시 연결할 수 있으며, enable / disable에 서버 이름을 지정하거나 all을 전달하면 대화 상자를 열지 않고도 연결 상태를 변경할 수 있습니다.",
       "firstSeen": "2026-06-20",
       "minVersion": "",
       "resources": []
@@ -1297,7 +1310,7 @@
       "resources": []
     },
     {
-      "type": "skill",
+      "type": "command",
       "name": "/simplify",
       "args": "[target]",
       "hasRequiredArg": false,
@@ -1691,6 +1704,30 @@
   ],
   "officialVideos": [
     {
+      "videoId": "uw9atnMi6oE",
+      "title": "Inside an 83-year-old submarine",
+      "url": "https://www.youtube.com/watch?v=uw9atnMi6oE",
+      "published": "2026-12-03T17:00:23+00:00"
+    },
+    {
+      "videoId": "v7nvfb1sAMA",
+      "title": "A season on the farm with AI",
+      "url": "https://www.youtube.com/watch?v=v7nvfb1sAMA",
+      "published": "2026-12-01T16:23:12+00:00"
+    },
+    {
+      "videoId": "WPWZ8tqrd3Y",
+      "title": "How AI is being used in medical research",
+      "url": "https://www.youtube.com/watch?v=WPWZ8tqrd3Y",
+      "published": "2026-12-01T15:19:51+00:00"
+    },
+    {
+      "videoId": "K2IxihMHFZ8",
+      "title": "The Claude founders playbook",
+      "url": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
+      "published": "2026-11-30T17:34:01+00:00"
+    },
+    {
       "videoId": "8Aoq6mJeAXI",
       "title": "Lessons from building agents on the Claude Platform",
       "url": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
@@ -1755,30 +1792,6 @@
       "title": "When to use every Claude model",
       "url": "https://www.youtube.com/watch?v=Esh-w8QVCpE",
       "published": "2026-11-12T16:34:54+00:00"
-    },
-    {
-      "videoId": "2_z9c-6AOSc",
-      "title": "Mariko Mori's world of radiant light",
-      "url": "https://www.youtube.com/watch?v=2_z9c-6AOSc",
-      "published": "2026-11-12T00:14:53+00:00"
-    },
-    {
-      "videoId": "C33hJGt-ySg",
-      "title": "Fable 5.2 or Opus? When to use each model in Claude Code",
-      "url": "https://www.youtube.com/watch?v=C33hJGt-ySg",
-      "published": "2026-11-11T17:30:20+00:00"
-    },
-    {
-      "videoId": "YewAJPawE7I",
-      "title": "Introducing Claude Whiteboards, Sheets, and Data",
-      "url": "https://www.youtube.com/watch?v=YewAJPawE7I",
-      "published": "2026-11-10T17:26:09+00:00"
-    },
-    {
-      "videoId": "Gy1jSeSzAhk",
-      "title": "Your apps have moved into Claude",
-      "url": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
-      "published": "2026-11-10T17:26:06+00:00"
     }
   ]
 }
